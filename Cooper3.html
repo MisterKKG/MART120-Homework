@@ -6,37 +6,45 @@
 <body>
   <h1>Contact Us</h1>
 
-  <form action="nextPage.html" type="Post">
-    First Name: <input type="text" id="fName"><br>
-    Last Name: <input type="text" id="lName"><br>
-    Email: <input type="text" id="email"><br>
-    Terms and Conditions: <input type="checkbox" id="terms"><br>
+  <form action="nextPage.html" method="post">
+    First Name: <input type="text" id="fName" required><br>
+    Last Name: <input type="text" id="lName" required><br>
+    Email: <input type="email" id="email" required><br>
+    Terms and Conditions: <input type="checkbox" id="terms" required><br>
     <input type="submit" value="Submit">
-    </form>
+  </form>
 
      <a href="Cooper.html">Go to HomePage</a>
      <a href="Cooper2.html">Go to Second Page</a>
 
-      <script>
+  <script>
     const fName = document.getElementById("fName");
     const lName = document.getElementById("lName");
     const email = document.getElementById("email");
     const terms = document.getElementById("terms");
 
-    fName.style.backgroundColor = "red";
-    lName.style.backgroundColor = "red";
-    email.style.backgroundColor = "red";
-   
     const inputs = [fName, lName, email];
 
     inputs.forEach(function(input) {
+      input.addEventListener("invalid", function() {
+        input.style.backgroundColor = "red";
+      });
+
       input.addEventListener("input", function() {
         if (input.value.trim() !== "") {
           input.style.backgroundColor = "white";
-        } else {
-          input.style.backgroundColor = "red";
         }
       });
+    });
+
+    terms.addEventListener("invalid", function() {
+      terms.style.outline = "2px solid red";
+    });
+
+    terms.addEventListener("change", function() {
+      if (terms.checked) {
+        terms.style.outline = "none";
+      }
     });
   </script>
 </body>

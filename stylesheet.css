@@ -1,0 +1,11 @@
+p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     color: #ff0303;
+}
+
+h1 {
+    font-family: georgia, 'Times New Roman', Times, serif;
+    color: rgb(38, 37, 37);
+    background-color: rgb(46, 147, 181);
+    display: inline-block;
+}
