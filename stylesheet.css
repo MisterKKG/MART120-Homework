@@ -9,3 +9,18 @@ h1 {
     background-color: rgb(46, 147, 181);
     display: inline-block;
 }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f6f8;
+    color: #333;
+    Margin: 30px;
+}
+
+a {
+    color: #176b87;
+}
+
+a:hover {
+    color: #a83232;
+}
